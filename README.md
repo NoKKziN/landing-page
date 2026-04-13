@@ -7,7 +7,7 @@ Este projeto é um site desenvolvido utilizando **Tailwind CSS**, com foco em ap
 ## 🚀 Demonstração
 
 🔗 Acesse o projeto:  
-
+https://nokkzin.github.io/landing-page/
 
 ---
 
